@@ -22,4 +22,30 @@ public class UsuarioController {
     public Usuario crearUsuario(@RequestBody Usuario usuario) {
         return usuarioRepo.save(usuario);
     }
+
+    @GetMapping("/{id}")
+    public Usuario obtenerUsuario(@PathVariable Long id) {
+        return usuarioRepo.findById(id)
+            .orElseThrow(() -> new RuntimeException("Usuario no encontrado con id " + id));
+    }
+
+    @PutMapping("/{id}")
+    public Usuario actualizarUsuario(@PathVariable Long id, @RequestBody Usuario usuarioActualizado) {
+        Usuario usuario = usuarioRepo.findById(id)
+            .orElseThrow(() -> new RuntimeException("Usuario no encontrado con id " + id));
+
+        usuario.setNombre(usuarioActualizado.getNombre());
+        usuario.setEmail(usuarioActualizado.getEmail());
+
+        return usuarioRepo.save(usuario);
+    }
+
+    @DeleteMapping("/{id}")
+    public String eliminarUsuario(@PathVariable Long id) {
+        Usuario usuario = usuarioRepo.findById(id)
+                .orElseThrow(() -> new RuntimeException("Usuario no encontrado con id " + id));
+        usuarioRepo.delete(usuario);
+        return "Usuario eliminado con id " + id;
+    }
+
 }
