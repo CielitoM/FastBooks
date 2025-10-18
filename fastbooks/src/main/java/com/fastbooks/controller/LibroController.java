@@ -1,7 +1,9 @@
-package com.ejemplo.fastbooks.controller;
+package com.fastbooks.controller;
 
-import com.ejemplo.fastbooks.model.Libro;
-import com.ejemplo.fastbooks.repository.LibroRepository;
+
+
+import com.fastbooks.model.Libro;
+import com.fastbooks.repository.LibroRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 

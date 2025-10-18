@@ -1,4 +1,6 @@
-package com.ejemplo.fastbooks.model;
+package com.fastbooks.model;
+
+
 
 import jakarta.persistence.*;
 
