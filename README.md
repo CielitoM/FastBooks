@@ -1,4 +1,4 @@
-# FastBooks — Proyecto de ejemplo
+# FastBooks
 
 Repositorio de la aplicación FastBooks: un servicio backend en Spring Boot con un cliente Python de ejemplo.
 
@@ -11,7 +11,7 @@ Repositorio de la aplicación FastBooks: un servicio backend en Spring Boot con 
   - `client.py` — script cliente.
   - `requirements.txt` — dependencias Python.
 
-## Resumen rápido
+## Resumen
 
 El backend expone una API REST para administrar libros, usuarios y préstamos.
 
